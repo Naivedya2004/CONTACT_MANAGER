@@ -1,0 +1,29 @@
+# from repo root
+cat > .gitignore << 'EOF'
+# Python/Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.venv/
+venv/
+media/
+staticfiles/
+local_settings.py
+
+# Node/Vite
+node_modules/
+dist/
+*.local
+.env.local
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+EOF
+
+git add .gitignore
+git commit -m "Add .gitignore"
+git push
